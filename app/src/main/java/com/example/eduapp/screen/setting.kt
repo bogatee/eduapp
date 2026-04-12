@@ -1,3 +1,5 @@
+// EduApp - Educational Maths Quiz for primary school students
+// Created for CP5307 Assignment 3
 package com.example.eduapp.screen
 
 import androidx.compose.foundation.background
